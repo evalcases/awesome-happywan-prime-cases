@@ -28,6 +28,16 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 </tr>
 </table>
 
+## Comparisons (1)
+
+HappyWan Prime side by side with other models. Each comparison also appears in the other models' repos.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-way-skydiving-selfie-comparison"><img src="assets/thumbs/three-way-skydiving-selfie-comparison.jpg" width="200" alt="Three-Model Skydiving Selfie Comparison"></a><br><a href="comparisons/three-way-skydiving-selfie-comparison.md">Three-Model Skydiving Selfie Comparison</a> · 👍 157</td>
+</tr>
+</table>
+
 ## What gets in
 
 Only good cases: ones whose original post reached our likes, views or heat bar (at least 100 points, likes + 2 × bookmarks).

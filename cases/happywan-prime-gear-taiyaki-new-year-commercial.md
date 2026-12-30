@@ -9,7 +9,7 @@ A 67-second multi-cut commercial for a fictional New Year's Eve 'Gear Taiyaki' s
 | Model | [HappyWan Prime](../README.md) |
 | Category | [video-ad-mv](https://www.evalcases.com/categories/video-ad-mv) |
 | Author | [@szounft](https://x.com/szounft) |
-| Original post | 2.7k views · 61 likes · 3 reposts · 2 bookmarks · 1 replies (as of 2026-12-29) |
+| Original post | 2.8k views · 61 likes · 3 reposts · 2 bookmarks · 1 replies (as of 2026-12-30) |
 
 ## Output
 

@@ -34,7 +34,7 @@ HappyWan Prime side by side with other models. Each comparison also appears in t
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-way-skydiving-selfie-comparison"><img src="assets/thumbs/three-way-skydiving-selfie-comparison.jpg" width="200" alt="Three-Model Skydiving Selfie Comparison"></a><br><a href="comparisons/three-way-skydiving-selfie-comparison.md">Three-Model Skydiving Selfie Comparison</a> · 👍 158</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/three-way-skydiving-selfie-comparison"><img src="assets/thumbs/three-way-skydiving-selfie-comparison.jpg" width="200" alt="Three-Model Skydiving Selfie Comparison"></a><br><a href="comparisons/three-way-skydiving-selfie-comparison.md">Three-Model Skydiving Selfie Comparison</a> · 👍 157</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/six-side-by-side-video-physics-comparisons"><img src="assets/thumbs/six-side-by-side-video-physics-comparisons.jpg" width="200" alt="Six Side-by-Side Video Scene Comparisons"></a><br><a href="comparisons/six-side-by-side-video-physics-comparisons.md">Six Side-by-Side Video Scene Comparisons</a> · 👍 51</td>
 </tr>
 </table>
